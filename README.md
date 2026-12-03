@@ -15,7 +15,7 @@ Zebra and quagga mussels (*Dreissena*) are invasive freshwater mussels in North 
 
 <table>
   <tr>
-    <td align="center"><img src="assets/quagga_mussel.png" height="160"></td>
+    <td align="center"><img src="assets/quagga_mussels.png" height="160"></td>
     <td align="center"><img src="assets/zebra_mussels_rock.png" height="160"></td>
     <td align="center"><img src="assets/quagga_mussels_pipe.png" height="160"></td>
   </tr>
@@ -33,7 +33,7 @@ Zebra and quagga mussels (*Dreissena*) are invasive freshwater mussels in North 
 Automated monitoring can already detect, classify and track organisms from images. However, these methods only inform us about the presence but not about their motility or viability.
 
 <p align="center">
-  <img src="assets/monitoring_pipeline.png" width="900">
+  <img src="assets/why_motility_matters.png" width="900">
 </p>
 <p align="center"><sub>Automated monitoring pipeline for invasive species.</sub></p>
 
