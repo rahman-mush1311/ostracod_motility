@@ -1,0 +1,68 @@
+# ===========================================================================
+# ostracod-motility — .gitignore
+# Rule: code is shared, lab data never is.
+# Commit this file FIRST, before any other file.
+# ===========================================================================
+
+# ---- Data (lab / USBR — never commit) -------------------------------------
+data/
+tox_data/
+*trackStore.txt
+*.xlsx
+*.xls
+*.mp4
+*.avi
+*.npy
+*.npz
+
+# ---- Results: ignore everything the code writes ... -----------------------
+results/*
+# ... except the paper results you add by hand
+!results/paper/
+!results/paper/**
+
+# ---- Trained models, scalers, pickles, checkpoints ------------------------
+*.keras
+*.h5
+*.hdf5
+*.pth
+*.pt
+*.pkl
+*.joblib
+epoch_checkpoints/
+checkpoints/
+
+# ---- Label / prediction CSVs outside results/paper ------------------------
+# (per-object CSVs contain expert labels -> treat as data)
+*.csv
+!results/paper/**/*.csv
+
+# ---- Python / tools --------------------------------------------------------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.env
+.venv/
+venv/
+env/
+*.log
+
+# ---- Editors / OS ----------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Archives / scratch ----------------------------------------------------
+*.zip
+*.bak
+*.tmp
+old/
+scratch/
+src/
