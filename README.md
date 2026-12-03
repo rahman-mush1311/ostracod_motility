@@ -15,9 +15,9 @@ Zebra and quagga mussels (*Dreissena*) are invasive freshwater mussels in North 
 
 <table>
   <tr>
-    <td align="center"><img src="assets/quagga_mussels.png" height="160"></td>
-    <td align="center"><img src="assets/zebra_mussels_rock.png" height="160"></td>
-    <td align="center"><img src="assets/quagga_mussels_pipe.png" height="160"></td>
+    <td align="center"><img src="assets/quagga_mussles.png" height="160"></td>
+    <td align="center"><img src="assets/zebra_mussles_rock.png" height="160"></td>
+    <td align="center"><img src="assets/quagga mussles pipe.png" height="160"></td>
   </tr>
   <tr>
     <td align="center">Quagga mussel</td>
@@ -33,7 +33,7 @@ Zebra and quagga mussels (*Dreissena*) are invasive freshwater mussels in North 
 Automated monitoring can already detect, classify and track organisms from images. However, these methods only inform us about the presence but not about their motility or viability.
 
 <p align="center">
-  <img src="assets/why_motility_matters.png" width="900">
+  <img src="assets/why_motility_matters.jpg" width="900">
 </p>
 <p align="center"><sub>Automated monitoring pipeline for invasive species.</sub></p>
 
@@ -43,12 +43,13 @@ Automated monitoring can already detect, classify and track organisms from image
 > **Can we reliably distinguish active swimming from passive drifting using only video-derived tracked trajectories without any external flow sensor?**
 
 **Input:** a tracked object, given as a sequence of pixel positions over time, $O = \{(x_i, y_i, t_i)\}_{i=1}^{N}$
+
 **Output:** one label per trajectory, **motile** (active swimming) or **non-motile** (passive drift with the water flow)
 
 <table>
   <tr>
     <td align="center"><img src="assets/motile_trajectory.png" width="400"></td>
-    <td align="center"><img src="assets/nonmotile_trajectory.png" width="400"></td>
+    <td align="center"><img src="assets/nonmotile_trajectory.png.png" width="400"></td>
   </tr>
   <tr>
     <td align="center"><b>Motile</b>: week-old ostracod swimming against and across the flow</td>
@@ -82,6 +83,8 @@ Test-set performance over 5 repeated 80/20 splits (mean ± std):
 | 6D Outlier | 0.89 ± 0.02 | 0.92 ± 0.01 | 0.81 ± 0.03 | 0.86 ± 0.02 |
 | **SVM** | **0.97 ± 0.01** | **0.96 ± 0.02** | **0.97 ± 0.02** | **0.96 ± 0.01** |
 | LSTM | 0.96 ± 0.01 | 0.94 ± 0.03 | 0.96 ± 0.02 | 0.95 ± 0.01 |
+
+### Is grid structure effective in capturing motion?
 
 <p align="center">
   <img src="assets/grid_displacement_stats.png" width="700">
