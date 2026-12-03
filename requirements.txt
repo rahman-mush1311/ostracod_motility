@@ -1,0 +1,9 @@
+# Used on Windows, conda env "gputest", NVIDIA T1000. TF 2.10 needs Python 3.7–3.10.
+# TensorFlow 2.10.x is the last release with GPU support on native Windows.
+tensorflow==2.10.1
+numpy<1.24          # TF 2.10 breaks with numpy >= 1.24
+pandas
+scikit-learn
+scipy
+matplotlib
+openpyxl            # reads .xlsx label files
